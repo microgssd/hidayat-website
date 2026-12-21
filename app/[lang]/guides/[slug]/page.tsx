@@ -1,0 +1,10 @@
+import Link from 'next/link'; import { notFound } from 'next/navigation'; import Head from '@/components/Head'; import { langOf } from '@/lib/page'; import { GUIDES } from '@/content/guides'; import texts from '@/content/salah-texts.json'; import { ayahsOf, srcName } from '@/lib/data'; import { arNum, num, pick, isLang } from '@/lib/i18n';
+type P = { params: Promise<{ lang: string; slug: string }> };
+export const dynamicParams = false; export const generateStaticParams = () => GUIDES.map((g) => ({ slug: g.slug }));
+export async function generateMetadata({ params }: P) { const { lang, slug } = await params; const g = GUIDES.find((x) => x.slug === slug); return g && isLang(lang) ? { title: pick(g.title, lang), description: pick(g.intro, lang) } : {}; }
+export default async function Page({ params }: P) {
+  const { lang, t } = await langOf(params); const { slug } = await params; const i = GUIDES.findIndex((x) => x.slug === slug); const g = GUIDES[i]; if (!g) notFound(); const nx = GUIDES[(i + 1) % GUIDES.length];
+  return <><Head title={pick(g.title, lang)} intro={pick(g.intro, lang)} angle={32 + i * 5} /><div className="wrap">{g.need && <div className="need"><h2>{t('need')}</h2><p>{pick(g.need, lang)}</p></div>}
+    <ol className="steps">{g.steps.map((s, j) => { const x = s.text ? texts[s.text as keyof typeof texts] : null; return <li key={j}><span className="rub">{num(j + 1, lang)}</span><div><p>{pick(s.t, lang)}</p>{x && <><p className="arab" lang="ar" dir="rtl">{x.ar}</p><span className="src">{srcName(x.book, lang)} {num(x.no, lang)}</span></>}{s.quran && <><p className="quran" lang="ar" dir="rtl">{ayahsOf(s.quran[0]).slice(s.quran[1] - 1, s.quran[2]).map((v, m) => <span key={m}>{v.ar} <span className="end">{'\u06dd' + arNum(s.quran![1] + m)}</span> </span>)}</p><Link className="src" href={`/${lang}/quran/${s.quran[0]}#a${s.quran[1]}`}>{t('readIn')}</Link></>}</div></li>; })}</ol>
+    <p className="note">{t('reviewNote')}</p><nav className="pn"><span /><Link href={`/${lang}/guides/${nx.slug}`}><span>{t('next')}</span>{pick(nx.title, lang)}</Link></nav></div></>;
+}

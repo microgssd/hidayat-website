@@ -1,0 +1,35 @@
+import type { T5 } from '../lib/i18n';
+/** Duas that are ayahs. The Arabic and translations are read from the Quran files, so they can never differ from the mushaf text. */
+export const QURAN_DUAS: { s: number; a: number; cat: string; title: T5 }[] = [
+  { s: 2, a: 201, cat: 'heart', title: ['Good in this life and the next', 'دنیا و آخرت کی بھلائی', 'Duniya o aakhirat ki bhalai', 'দুনিয়া ও আখিরাতের কল্যাণ', 'خير الدنيا والآخرة'] },
+  { s: 2, a: 286, cat: 'heart', title: ['When the burden feels heavy', 'جب بوجھ بھاری لگے', 'Jab bojh bhaari lage', 'বোঝা যখন ভারী মনে হয়', 'عند ثقل الحمل'] },
+  { s: 3, a: 8, cat: 'heart', title: ['To stay guided', 'ہدایت پر قائم رہنے کے لیے', 'Hidayat par qaim rehne ke liye', 'হেদায়াতে অটল থাকতে', 'للثبات على الهداية'] },
+  { s: 7, a: 23, cat: 'forgive', title: ['The dua of Adam and Hawwa', 'آدم و حوا علیہما السلام کی دعا', 'Aadam o Hawwa ki dua', 'আদম ও হাওয়ার দোয়া', 'دعاء آدم وحواء'] },
+  { s: 3, a: 147, cat: 'forgive', title: ['Forgiveness and firm steps', 'بخشش اور ثابت قدمی', 'Bakhshish aur sabit-qadmi', 'ক্ষমা ও দৃঢ়তা', 'المغفرة وثبات الأقدام'] },
+  { s: 59, a: 10, cat: 'forgive', title: ['For believers before us', 'ہم سے پہلے ایمان والوں کے لیے', 'Hum se pehle iman walon ke liye', 'পূর্ববর্তী মুমিনদের জন্য', 'للمؤمنين الذين سبقونا'] },
+  { s: 14, a: 40, cat: 'family', title: ['For children who pray', 'نمازی اولاد کے لیے', 'Namazi aulad ke liye', 'সালাত আদায়কারী সন্তানের জন্য', 'لذرية مقيمة للصلاة'] },
+  { s: 17, a: 24, cat: 'family', title: ['For parents', 'والدین کے لیے', 'Walidain ke liye', 'বাবা-মায়ের জন্য', 'للوالدين'] },
+  { s: 25, a: 74, cat: 'family', title: ['For spouse and children', 'شریک حیات اور اولاد کے لیے', 'Shareek-e-hayat aur aulad ke liye', 'স্বামী-স্ত্রী ও সন্তানের জন্য', 'للأزواج والذرية'] },
+  { s: 20, a: 114, cat: 'knowledge', title: ['For knowledge', 'علم میں اضافے کے لیے', 'Ilm mein izafe ke liye', 'জ্ঞান বৃদ্ধির জন্য', 'لزيادة العلم'] },
+  { s: 20, a: 25, cat: 'knowledge', title: ['Before speaking or an exam', 'بات یا امتحان سے پہلے', 'Baat ya imtihan se pehle', 'কথা বা পরীক্ষার আগে', 'قبل الكلام أو الاختبار'] },
+  { s: 21, a: 83, cat: 'healing', title: ['The dua of Ayyub in illness', 'بیماری میں ایوب علیہ السلام کی دعا', 'Beemari mein Ayyub (AS) ki dua', 'অসুস্থতায় আইয়ুব (আ.)-এর দোয়া', 'دعاء أيوب في المرض'] },
+  { s: 21, a: 87, cat: 'heart', title: ['The dua of Yunus in distress', 'مصیبت میں یونس علیہ السلام کی دعا', 'Museebat mein Yunus (AS) ki dua', 'বিপদে ইউনুস (আ.)-এর দোয়া', 'دعاء يونس في الكرب'] },
+  { s: 28, a: 24, cat: 'heart', title: ['The dua of Musa in need', 'ضرورت میں موسیٰ علیہ السلام کی دعا', 'Zaroorat mein Musa (AS) ki dua', 'প্রয়োজনে মূসা (আ.)-এর দোয়া', 'دعاء موسى عند الحاجة'] },
+  { s: 18, a: 10, cat: 'knowledge', title: ['For a clear way forward', 'درست راستے کے لیے', 'Durust raaste ke liye', 'সঠিক পথের জন্য', 'لتيسير الأمر والرشد'] },
+  { s: 2, a: 255, cat: 'sleep', title: ['Ayat al-Kursi', 'آیت الکرسی', 'Ayat-ul-Kursi', 'আয়াতুল কুরসি', 'آية الكرسي'] },
+];
+export const DUA_CATS: Record<string, T5> = {
+  morning: ['Morning and evening', 'صبح و شام', 'Subah o shaam', 'সকাল ও সন্ধ্যা', 'الصباح والمساء'],
+  sleep: ['Sleep', 'نیند', 'Neend', 'ঘুম', 'النوم'],
+  home: ['Home', 'گھر', 'Ghar', 'ঘর', 'المنزل'],
+  food: ['Food and fasting', 'کھانا اور روزہ', 'Khana aur roza', 'খাবার ও রোজা', 'الطعام والصيام'],
+  mosque: ['Mosque and adhan', 'مسجد اور اذان', 'Masjid aur azaan', 'মসজিদ ও আযান', 'المسجد والأذان'],
+  salah: ['In and after prayer', 'نماز میں اور بعد', 'Namaz mein aur baad', 'সালাতে ও পরে', 'في الصلاة وبعدها'],
+  travel: ['Travel', 'سفر', 'Safar', 'সফর', 'السفر'],
+  heart: ['Worry and hope', 'پریشانی اور امید', 'Pareshani aur umeed', 'দুশ্চিন্তা ও আশা', 'الهم والرجاء'],
+  forgive: ['Forgiveness', 'بخشش', 'Bakhshish', 'ক্ষমা', 'المغفرة'],
+  family: ['Family', 'خاندان', 'Khandan', 'পরিবার', 'الأسرة'],
+  knowledge: ['Knowledge and guidance', 'علم اور رہنمائی', 'Ilm aur rehnumai', 'জ্ঞান ও দিশা', 'العلم والهداية'],
+  healing: ['Illness', 'بیماری', 'Beemari', 'অসুস্থতা', 'المرض'],
+  ramadan: ['Ramadan', 'رمضان', 'Ramzan', 'রমজান', 'رمضان'],
+};

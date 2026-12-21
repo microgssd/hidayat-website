@@ -1,0 +1,3 @@
+import Link from 'next/link'; import Head from '@/components/Head'; import { langOf, meta, type LP } from '@/lib/page'; import { GUIDES } from '@/content/guides'; import { pick } from '@/lib/i18n';
+export const generateMetadata = meta('guides');
+export default async function Page({ params }: LP) { const { lang, t } = await langOf(params); return <><Head title={t('guides')} intro={t('reviewNote')} angle={57} /><div className="wrap"><ul className="lines">{GUIDES.map((g) => <li key={g.slug}><Link href={`/${lang}/guides/${g.slug}`}><b>{pick(g.title, lang)}</b><span>{pick(g.intro, lang)}</span></Link></li>)}</ul></div></>; }

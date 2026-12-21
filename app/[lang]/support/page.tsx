@@ -1,0 +1,3 @@
+import Head from '@/components/Head'; import Pay from '@/components/Pay'; import { langOf, meta, type LP } from '@/lib/page'; import { PURPOSE } from '@/content/pages'; import { GIFTS } from '@/lib/pay'; import { pick } from '@/lib/i18n';
+export const generateMetadata = meta('support');
+export default async function Page({ params }: LP) { const { t, lang } = await langOf(params); return <><Head title={t('support')} angle={65} /><div className="wrap story">{PURPOSE.map((p, i) => <p key={i}>{pick(p, lang)}</p>)}<div className="gifts">{GIFTS.map((g) => <Pay key={g} item={`gift:${g}`} line label={t('donate', { n: g })} />)}</div></div></>; }

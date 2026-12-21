@@ -1,0 +1,8 @@
+import Link from 'next/link'; import Head from '@/components/Head'; import { PlayAyah } from '@/components/HomeBits'; import { langOf, meta, type LP } from '@/lib/page'; import { ayahsOf, surahs, trans, srcName } from '@/lib/data'; import { QURAN_DUAS, DUA_CATS } from '@/content/duas-quran'; import duas from '@/content/duas-hadith.json'; import { DATA_KEY, num, pick, type T5 } from '@/lib/i18n';
+export const generateMetadata = meta('duas');
+export default async function Page({ params }: LP) {
+  const { lang, t } = await langOf(params); const k = DATA_KEY[lang];
+  return <><Head title={t('duas')} angle={38}><nav className="chips">{Object.entries(DUA_CATS).map(([c, n]) => <a key={c} href={`#${c}`}>{pick(n, lang)}</a>)}</nav></Head><div className="wrap">{Object.entries(DUA_CATS).map(([c, name]) => <section key={c} id={c} className="dcat"><h2>{pick(name, lang)}</h2>
+    {duas.filter((d) => d.cat === c).map((d) => <article key={d.id} id={d.id}><h3>{d.title[k]}</h3><p className="arab" lang="ar" dir="rtl">{d.ar}</p>{lang !== 'ar' && <p className="tr">{d[k as 'en']}</p>}<span className="src">{srcName(d.book, lang)} {num(d.no, lang)}</span></article>)}
+    {QURAN_DUAS.filter((d) => d.cat === c).map((d) => { const v = ayahsOf(d.s)[d.a - 1], s = surahs()[d.s - 1]; return <article key={`${d.s}:${d.a}`}><h3>{pick(d.title as T5, lang)}</h3><p className="quran" lang="ar" dir="rtl">{v.ar}</p>{lang !== 'ar' && <p className="tr">{trans(v, lang)}</p>}<div className="row"><Link className="src" href={`/${lang}/quran/${d.s}/${d.a}`}>{lang === 'ar' || lang === 'ur' ? s.ar : s.name} {num(`${d.s}:${d.a}`, lang)}</Link><PlayAyah s={d.s} a={d.a} title={s.name} /></div></article>; })}</section>)}</div></>;
+}

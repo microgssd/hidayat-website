@@ -1,0 +1,3 @@
+import Link from 'next/link'; import Head from '@/components/Head'; import { langOf, meta, type LP } from '@/lib/page'; import { SEERAH } from '@/content/stories'; import { num, pick } from '@/lib/i18n';
+export const generateMetadata = meta('seerah');
+export default async function Page({ params }: LP) { const { lang, t } = await langOf(params); return <><Head title={t('seerah')} angle={70} /><ol className="tl wrap">{SEERAH.map((e) => <li key={e.year}><span className="yr">{num(e.year, lang)}</span><div><h2>{pick(e.title, lang)}</h2><p>{pick(e.text, lang)}</p>{e.ref && <Link href={`/${lang}/quran/${e.ref[0]}/${e.ref[1]}`}>{t('quran')} {num(`${e.ref[0]}:${e.ref[1]}`, lang)}</Link>}</div></li>)}</ol></>; }

@@ -1,0 +1,3 @@
+import Head from '@/components/Head'; import StoryDoor from '@/components/StoryDoor'; import { langOf, meta, type LP } from '@/lib/page'; import { STORIES } from '@/content/stories'; import { pick } from '@/lib/i18n';
+export const generateMetadata = meta('stories');
+export default async function Page({ params }: LP) { const { lang, t } = await langOf(params); return <><Head title={t('stories')} angle={48} /><div className="wrap doors grid">{STORIES.map((x, i) => <StoryDoor key={x.slug} i={i} href={`/${lang}/stories/${x.slug}`} name={pick(x.name, lang)} hook={pick(x.hook, lang)} />)}</div></>; }
