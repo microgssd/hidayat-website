@@ -1,0 +1,4 @@
+import Link from 'next/link'; import { DESC, X } from '@/content/extra'; import { ADAB_TITLE } from '@/content/adab';
+import Head from '@/components/Head'; import StoryDoor from '@/components/StoryDoor'; import { langOf, meta, type LP } from '@/lib/page'; import { STORIES } from '@/content/stories'; import { pick } from '@/lib/i18n';
+export const generateMetadata = meta('stories');
+export default async function Page({ params }: LP) { const { lang, t } = await langOf(params); return <><Head title={t('stories')} intro={pick(DESC.stories, lang)} scene="nuh" icon="stories" /><div className="wrap doors grid">{STORIES.map((x) => <StoryDoor key={x.slug} slug={x.slug} href={`/${lang}/stories/${x.slug}`} name={pick(x.name, lang)} hook={pick(x.hook, lang)} />)}</div><p className="wrap note pic-n">{pick(X.noFigures, lang)} <Link href={`/${lang}/privacy#adab`}>{pick(ADAB_TITLE, lang)}</Link></p></>; }

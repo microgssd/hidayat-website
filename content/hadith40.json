@@ -1,0 +1,302 @@
+[
+{
+"id": 1,
+"book": "bukhari",
+"no": 1,
+"ar": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى",
+"en": "Actions are judged by intentions, and each person will have what they intended.",
+"ur": "اعمال کا دارومدار نیتوں پر ہے، اور ہر شخص کو وہی ملے گا جس کی اس نے نیت کی۔",
+"ru": "Aamaal ka daromadar niyyaton par hai, aur har shakhs ko wohi milega jis ki us ne niyyat ki.",
+"bn": "সকল কাজ নিয়তের উপর নির্ভরশীল, আর প্রত্যেক মানুষ তা-ই পাবে যা সে নিয়ত করেছে।"
+},
+{
+"id": 2,
+"book": "muslim",
+"no": 55,
+"ar": "الدِّينُ النَّصِيحَةُ",
+"en": "Religion is sincerity.",
+"ur": "دین خیر خواہی کا نام ہے۔",
+"ru": "Deen khair-khwahi ka naam hai.",
+"bn": "দ্বীন হলো কল্যাণকামিতা।"
+},
+{
+"id": 3,
+"book": "bukhari",
+"no": 13,
+"ar": "لا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ",
+"en": "None of you truly believes until he loves for his brother what he loves for himself.",
+"ur": "تم میں سے کوئی مومن نہیں ہو سکتا جب تک اپنے بھائی کے لیے وہی پسند نہ کرے جو اپنے لیے پسند کرتا ہے۔",
+"ru": "Tum mein se koi momin nahi ho sakta jab tak apne bhai ke liye wohi pasand na kare jo apne liye pasand karta hai.",
+"bn": "তোমাদের কেউ মুমিন হবে না, যতক্ষণ না সে নিজের জন্য যা পছন্দ করে তার ভাইয়ের জন্যও তা পছন্দ করে।"
+},
+{
+"id": 4,
+"book": "bukhari",
+"no": 6475,
+"ar": "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا، أَوْ لِيَصْمُتْ",
+"en": "Whoever believes in Allah and the Last Day should speak good or stay silent.",
+"ur": "جو اللہ اور آخرت کے دن پر ایمان رکھتا ہے وہ اچھی بات کہے یا خاموش رہے۔",
+"ru": "Jo Allah aur aakhirat ke din par iman rakhta hai woh achhi baat kahe ya khamosh rahe.",
+"bn": "যে আল্লাহ ও শেষ দিনে বিশ্বাস রাখে, সে যেন ভালো কথা বলে অথবা চুপ থাকে।"
+},
+{
+"id": 5,
+"book": "bukhari",
+"no": 10,
+"ar": "الْمُسْلِمُ مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ",
+"en": "A Muslim is one from whose tongue and hand other Muslims are safe.",
+"ur": "مسلمان وہ ہے جس کی زبان اور ہاتھ سے دوسرے مسلمان محفوظ رہیں۔",
+"ru": "Musalman woh hai jis ki zaban aur haath se doosre musalman mehfooz rahein.",
+"bn": "মুসলিম সে-ই, যার জিহ্বা ও হাত থেকে অন্য মুসলিমরা নিরাপদ থাকে।"
+},
+{
+"id": 6,
+"book": "bukhari",
+"no": 5027,
+"ar": "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ",
+"en": "The best of you are those who learn the Quran and teach it.",
+"ur": "تم میں سب سے بہتر وہ ہے جو قرآن سیکھے اور سکھائے۔",
+"ru": "Tum mein sab se behtar woh hai jo Quran seekhe aur sikhaye.",
+"bn": "তোমাদের মধ্যে সর্বোত্তম সে, যে কুরআন শেখে ও শেখায়।"
+},
+{
+"id": 7,
+"book": "muslim",
+"no": 223,
+"ar": "الطُّهُورُ شَطْرُ الإِيمَانِ",
+"en": "Purity is half of faith.",
+"ur": "پاکیزگی آدھا ایمان ہے۔",
+"ru": "Pakeezgi aadha iman hai.",
+"bn": "পবিত্রতা ঈমানের অর্ধেক।"
+},
+{
+"id": 8,
+"book": "bukhari",
+"no": 69,
+"ar": "يَسِّرُوا وَلاَ تُعَسِّرُوا، وَبَشِّرُوا وَلاَ تُنَفِّرُوا",
+"en": "Make things easy and do not make them hard; give good news and do not drive people away.",
+"ur": "آسانی کرو، سختی نہ کرو؛ خوشخبری دو، نفرت نہ دلاؤ۔",
+"ru": "Aasani karo, sakhti na karo; khushkhabri do, nafrat na dilao.",
+"bn": "সহজ করো, কঠিন করো না; সুসংবাদ দাও, মানুষকে দূরে সরিয়ে দিও না।"
+},
+{
+"id": 9,
+"book": "bukhari",
+"no": 6114,
+"ar": "لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّدِيدُ الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ",
+"en": "The strong one is not the one who wrestles others down; the strong one is the one who controls himself when angry.",
+"ur": "طاقتور وہ نہیں جو کشتی میں پچھاڑ دے، طاقتور وہ ہے جو غصے کے وقت اپنے آپ پر قابو رکھے۔",
+"ru": "Taqatwar woh nahi jo kushti mein pachhaar de, taqatwar woh hai jo ghusse ke waqt apne aap par qaboo rakhe.",
+"bn": "সে শক্তিশালী নয় যে কুস্তিতে অন্যকে হারায়; বরং শক্তিশালী সে, যে রাগের সময় নিজেকে নিয়ন্ত্রণ করে।"
+},
+{
+"id": 10,
+"book": "bukhari",
+"no": 6406,
+"ar": "كَلِمَتَانِ خَفِيفَتَانِ عَلَى اللِّسَانِ، ثَقِيلَتَانِ فِي الْمِيزَانِ، حَبِيبَتَانِ إِلَى الرَّحْمَنِ، سُبْحَانَ اللَّهِ الْعَظِيمِ، سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+"en": "Two phrases are light on the tongue, heavy on the scale and beloved to the Most Merciful: SubhanAllahil-Azeem, SubhanAllahi wa bihamdih.",
+"ur": "دو کلمے زبان پر ہلکے، میزان میں بھاری اور رحمٰن کو محبوب ہیں: سبحان اللہ العظیم، سبحان اللہ وبحمدہ۔",
+"ru": "Do kalme zaban par halke, meezan mein bhaari aur Rahman ko mehboob hain: SubhanAllahil-Azeem, SubhanAllahi wa bihamdih.",
+"bn": "দুটি বাক্য জিহ্বায় হালকা, মীযানে ভারী এবং দয়াময়ের কাছে প্রিয়: সুবহানাল্লাহিল আযীম, সুবহানাল্লাহি ওয়া বিহামদিহ।"
+},
+{
+"id": 11,
+"book": "bukhari",
+"no": 6013,
+"ar": "مَنْ لاَ يَرْحَمُ لاَ يُرْحَمُ",
+"en": "Whoever shows no mercy will be shown no mercy.",
+"ur": "جو رحم نہیں کرتا اس پر رحم نہیں کیا جاتا۔",
+"ru": "Jo reham nahi karta us par reham nahi kiya jata.",
+"bn": "যে দয়া করে না, তাকে দয়া করা হয় না।"
+},
+{
+"id": 12,
+"book": "tirmidhi",
+"no": 1924,
+"ar": "الرَّاحِمُونَ يَرْحَمُهُمُ الرَّحْمَنُ ارْحَمُوا مَنْ فِي الأَرْضِ يَرْحَمْكُمْ مَنْ فِي السَّمَاءِ",
+"en": "The merciful are shown mercy by the Most Merciful. Be merciful to those on earth and the One above the heavens will be merciful to you.",
+"ur": "رحم کرنے والوں پر رحمٰن رحم کرتا ہے۔ تم زمین والوں پر رحم کرو، آسمان والا تم پر رحم کرے گا۔",
+"ru": "Reham karne walon par Rahman reham karta hai. Tum zameen walon par reham karo, aasman wala tum par reham karega.",
+"bn": "দয়াকারীদের প্রতি দয়াময় দয়া করেন। তোমরা পৃথিবীবাসীর প্রতি দয়া করো, আসমানে যিনি আছেন তিনি তোমাদের প্রতি দয়া করবেন।"
+},
+{
+"id": 13,
+"book": "tirmidhi",
+"no": 1954,
+"ar": "مَنْ لاَ يَشْكُرِ النَّاسَ لاَ يَشْكُرِ اللَّهَ",
+"en": "Whoever does not thank people does not thank Allah.",
+"ur": "جو لوگوں کا شکر ادا نہیں کرتا وہ اللہ کا شکر ادا نہیں کرتا۔",
+"ru": "Jo logon ka shukar ada nahi karta woh Allah ka shukar ada nahi karta.",
+"bn": "যে মানুষের কৃতজ্ঞতা প্রকাশ করে না, সে আল্লাহরও কৃতজ্ঞতা প্রকাশ করে না।"
+},
+{
+"id": 14,
+"book": "tirmidhi",
+"no": 1987,
+"ar": "اتَّقِ اللَّهَ حَيْثُمَا كُنْتَ وَأَتْبِعِ السَّيِّئَةَ الْحَسَنَةَ تَمْحُهَا وَخَالِقِ النَّاسَ بِخُلُقٍ حَسَنٍ",
+"en": "Be mindful of Allah wherever you are, follow a bad deed with a good one to wipe it out, and treat people with good character.",
+"ur": "جہاں بھی رہو اللہ سے ڈرو، برائی کے بعد نیکی کرو وہ اسے مٹا دے گی، اور لوگوں سے اچھے اخلاق سے پیش آؤ۔",
+"ru": "Jahan bhi raho Allah se daro, burai ke baad neki karo woh usay mita degi, aur logon se achhe akhlaq se pesh aao.",
+"bn": "যেখানেই থাকো আল্লাহকে ভয় করো, মন্দ কাজের পর ভালো কাজ করো—তা মন্দকে মুছে দেবে, আর মানুষের সাথে সুন্দর আচরণ করো।"
+},
+{
+"id": 15,
+"book": "muslim",
+"no": 2564,
+"ar": "إِنَّ اللَّهَ لاَ يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ",
+"en": "Allah does not look at your appearance or your wealth, but He looks at your hearts and your deeds.",
+"ur": "اللہ تمہاری صورتوں اور مال کو نہیں دیکھتا بلکہ تمہارے دلوں اور اعمال کو دیکھتا ہے۔",
+"ru": "Allah tumhari sooraton aur maal ko nahi dekhta balke tumhare dilon aur aamaal ko dekhta hai.",
+"bn": "আল্লাহ তোমাদের চেহারা ও সম্পদের দিকে তাকান না, বরং তোমাদের অন্তর ও আমলের দিকে তাকান।"
+},
+{
+"id": 16,
+"book": "bukhari",
+"no": 6021,
+"ar": "كُلُّ مَعْرُوفٍ صَدَقَةٌ",
+"en": "Every act of kindness is charity.",
+"ur": "ہر نیکی صدقہ ہے۔",
+"ru": "Har neki sadqa hai.",
+"bn": "প্রতিটি ভালো কাজই সদকা।"
+},
+{
+"id": 17,
+"book": "bukhari",
+"no": 1427,
+"ar": "الْيَدُ الْعُلْيَا خَيْرٌ مِنَ الْيَدِ السُّفْلَى",
+"en": "The upper hand is better than the lower hand: the one that gives is better than the one that takes.",
+"ur": "اوپر والا ہاتھ نیچے والے ہاتھ سے بہتر ہے، یعنی دینے والا لینے والے سے بہتر ہے۔",
+"ru": "Oopar wala haath neeche wale haath se behtar hai, yani dene wala lene wale se behtar hai.",
+"bn": "উপরের হাত নিচের হাতের চেয়ে উত্তম, অর্থাৎ দাতার হাত গ্রহীতার হাতের চেয়ে উত্তম।"
+},
+{
+"id": 18,
+"book": "bukhari",
+"no": 38,
+"ar": "مَنْ صَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ",
+"en": "Whoever fasts Ramadan with faith, hoping for reward, will have their past sins forgiven.",
+"ur": "جس نے ایمان اور ثواب کی امید کے ساتھ رمضان کے روزے رکھے اس کے پچھلے گناہ معاف کر دیے گئے۔",
+"ru": "Jis ne iman aur sawab ki umeed ke saath Ramzan ke roze rakhe us ke pichhle gunah maaf kar diye gaye.",
+"bn": "যে ঈমান ও সওয়াবের আশায় রমজানের রোজা রাখে, তার পূর্বের গুনাহ মাফ করে দেওয়া হয়।"
+},
+{
+"id": 19,
+"book": "bukhari",
+"no": 6416,
+"ar": "كُنْ فِي الدُّنْيَا كَأَنَّكَ غَرِيبٌ، أَوْ عَابِرُ سَبِيلٍ",
+"en": "Be in this world as if you were a stranger or a traveller passing through.",
+"ur": "دنیا میں ایسے رہو جیسے تم اجنبی ہو یا راستہ چلتے مسافر۔",
+"ru": "Duniya mein aise raho jaise tum ajnabi ho ya raasta chalte musafir.",
+"bn": "দুনিয়াতে এমনভাবে থাকো যেন তুমি একজন অপরিচিত বা পথচারী মুসাফির।"
+},
+{
+"id": 20,
+"book": "muslim",
+"no": 2588,
+"ar": "مَا نَقَصَتْ صَدَقَةٌ مِنْ مَالٍ",
+"en": "Charity does not decrease wealth.",
+"ur": "صدقہ مال کو کم نہیں کرتا۔",
+"ru": "Sadqa maal ko kam nahi karta.",
+"bn": "দান সম্পদ কমায় না।"
+},
+{
+"id": 21,
+"book": "tirmidhi",
+"no": 3895,
+"ar": "خَيْرُكُمْ خَيْرُكُمْ لأَهْلِهِ وَأَنَا خَيْرُكُمْ لأَهْلِي",
+"en": "The best of you is the one who is best to his family, and I am the best of you to my family.",
+"ur": "تم میں بہترین وہ ہے جو اپنے گھر والوں کے لیے بہترین ہو، اور میں اپنے گھر والوں کے لیے تم سب سے بہتر ہوں۔",
+"ru": "Tum mein behtareen woh hai jo apne ghar walon ke liye behtareen ho, aur main apne ghar walon ke liye tum sab se behtar hoon.",
+"bn": "তোমাদের মধ্যে সে-ই উত্তম, যে তার পরিবারের কাছে উত্তম; আর আমি আমার পরিবারের কাছে তোমাদের মধ্যে উত্তম।"
+},
+{
+"id": 22,
+"book": "bukhari",
+"no": 5376,
+"ar": "يَا غُلاَمُ سَمِّ اللَّهَ، وَكُلْ بِيَمِينِكَ وَكُلْ مِمَّا يَلِيكَ",
+"en": "Young man, say the name of Allah, eat with your right hand, and eat from what is in front of you.",
+"ur": "بیٹے! اللہ کا نام لو، دائیں ہاتھ سے کھاؤ اور اپنے سامنے سے کھاؤ۔",
+"ru": "Bete! Allah ka naam lo, daayen haath se khao aur apne saamne se khao.",
+"bn": "হে বালক! আল্লাহর নাম নাও, ডান হাতে খাও এবং তোমার সামনে থেকে খাও।"
+},
+{
+"id": 23,
+"book": "muslim",
+"no": 2999,
+"ar": "عَجَبًا لأَمْرِ الْمُؤْمِنِ إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ وَلَيْسَ ذَاكَ لأَحَدٍ إِلاَّ لِلْمُؤْمِنِ إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ فَكَانَ خَيْرًا لَهُ وَإِنْ أَصَابَتْهُ ضَرَّاءُ صَبَرَ فَكَانَ خَيْرًا لَهُ",
+"en": "How wonderful is the affair of the believer: all of it is good. If ease comes he is thankful, and that is good for him; if hardship comes he is patient, and that is good for him.",
+"ur": "مومن کا معاملہ عجیب ہے، اس کا ہر کام خیر ہے۔ خوشی ملے تو شکر کرتا ہے، یہ اس کے لیے خیر ہے؛ تکلیف پہنچے تو صبر کرتا ہے، یہ بھی اس کے لیے خیر ہے۔",
+"ru": "Momin ka mamla ajeeb hai, us ka har kaam khair hai. Khushi mile to shukar karta hai, yeh us ke liye khair hai; takleef pohanche to sabar karta hai, yeh bhi us ke liye khair hai.",
+"bn": "মুমিনের ব্যাপারটি বিস্ময়কর, তার সবকিছুই কল্যাণময়। সুখ পেলে সে শোকর করে, তা তার জন্য কল্যাণ; কষ্ট পেলে সে সবর করে, তাও তার জন্য কল্যাণ।"
+},
+{
+"id": 24,
+"book": "ibnmajah",
+"no": 224,
+"ar": "طَلَبُ الْعِلْمِ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ",
+"en": "Seeking knowledge is a duty upon every Muslim.",
+"ur": "علم حاصل کرنا ہر مسلمان پر فرض ہے۔",
+"ru": "Ilm hasil karna har musalman par farz hai.",
+"bn": "জ্ঞান অর্জন করা প্রত্যেক মুসলিমের উপর ফরজ।"
+},
+{
+"id": 25,
+"book": "bukhari",
+"no": 8,
+"ar": "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ شَهَادَةِ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلاَةِ، وَإِيتَاءِ الزَّكَاةِ، وَالْحَجِّ، وَصَوْمِ رَمَضَانَ",
+"en": "Islam is built on five: testifying that there is no god but Allah and that Muhammad is His Messenger, establishing prayer, giving zakat, Hajj, and fasting Ramadan.",
+"ur": "اسلام کی بنیاد پانچ چیزوں پر ہے: گواہی دینا کہ اللہ کے سوا کوئی معبود نہیں اور محمد اللہ کے رسول ہیں، نماز قائم کرنا، زکوٰۃ دینا، حج کرنا اور رمضان کے روزے رکھنا۔",
+"ru": "Islam ki buniyad paanch cheezon par hai: gawahi dena ke Allah ke siwa koi mabood nahi aur Muhammad Allah ke Rasool hain, namaz qaim karna, zakat dena, Hajj karna aur Ramzan ke roze rakhna.",
+"bn": "ইসলামের ভিত্তি পাঁচটি: সাক্ষ্য দেওয়া যে আল্লাহ ছাড়া কোনো ইলাহ নেই ও মুহাম্মাদ আল্লাহর রাসূল, সালাত কায়েম করা, যাকাত দেওয়া, হজ করা এবং রমজানের রোজা রাখা।"
+},
+{
+"id": 26,
+"book": "tirmidhi",
+"no": 1956,
+"ar": "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ صَدَقَةٌ",
+"en": "Your smile to your brother is charity for you.",
+"ur": "اپنے بھائی کے سامنے مسکرانا تمہارے لیے صدقہ ہے۔",
+"ru": "Apne bhai ke saamne muskurana tumhare liye sadqa hai.",
+"bn": "তোমার ভাইয়ের সামনে তোমার হাসি তোমার জন্য সদকা।"
+},
+{
+"id": 27,
+"book": "tirmidhi",
+"no": 2317,
+"ar": "مِنْ حُسْنِ إِسْلاَمِ الْمَرْءِ تَرْكُهُ مَا لاَ يَعْنِيهِ",
+"en": "Part of a person's good Islam is leaving alone what does not concern him.",
+"ur": "آدمی کے اسلام کی خوبی یہ ہے کہ وہ فضول باتوں کو چھوڑ دے۔",
+"ru": "Aadmi ke Islam ki khoobi yeh hai ke woh fuzool baaton ko chhor de.",
+"bn": "মানুষের ইসলামের সৌন্দর্যের একটি দিক হলো অনর্থক বিষয় ছেড়ে দেওয়া।"
+},
+{
+"id": 28,
+"book": "muslim",
+"no": 482,
+"ar": "أَقْرَبُ مَا يَكُونُ الْعَبْدُ مِنْ رَبِّهِ وَهُوَ سَاجِدٌ فَأَكْثِرُوا الدُّعَاءَ",
+"en": "A servant is closest to his Lord when he is in prostration, so make much dua then.",
+"ur": "بندہ اپنے رب کے سب سے قریب سجدے میں ہوتا ہے، پس اس میں خوب دعا کرو۔",
+"ru": "Banda apne Rab ke sab se qareeb sajde mein hota hai, pas us mein khoob dua karo.",
+"bn": "বান্দা সিজদারত অবস্থায় তার রবের সবচেয়ে নিকটবর্তী হয়, তাই তখন বেশি বেশি দোয়া করো।"
+},
+{
+"id": 29,
+"book": "muslim",
+"no": 2586,
+"ar": "مَثَلُ الْمُؤْمِنِينَ فِي تَوَادِّهِمْ وَتَرَاحُمِهِمْ وَتَعَاطُفِهِمْ مَثَلُ الْجَسَدِ إِذَا اشْتَكَى مِنْهُ عُضْوٌ تَدَاعَى لَهُ سَائِرُ الْجَسَدِ بِالسَّهَرِ وَالْحُمَّى",
+"en": "The believers, in their love, mercy and care for one another, are like one body: when one part hurts, the whole body responds with sleeplessness and fever.",
+"ur": "مومنوں کی مثال باہمی محبت، رحم اور شفقت میں ایک جسم کی سی ہے؛ جب ایک عضو کو تکلیف ہو تو سارا جسم بے خوابی اور بخار میں شریک ہوتا ہے۔",
+"ru": "Mominon ki misaal aapas ki mohabbat, reham aur shafqat mein aik jism ki si hai; jab aik hissay ko takleef ho to saara jism be-khwabi aur bukhar mein shareek hota hai.",
+"bn": "পারস্পরিক ভালোবাসা, দয়া ও সহমর্মিতায় মুমিনরা একটি দেহের মতো; একটি অঙ্গ কষ্ট পেলে পুরো দেহ অনিদ্রা ও জ্বরে সাড়া দেয়।"
+},
+{
+"id": 30,
+"book": "ibnmajah",
+"no": 2340,
+"ar": "لاَ ضَرَرَ وَلاَ ضِرَارَ",
+"en": "There should be no harm and no returning of harm.",
+"ur": "نہ نقصان پہنچانا ہے اور نہ بدلے میں نقصان دینا۔",
+"ru": "Na nuqsan pohanchana hai aur na badle mein nuqsan dena.",
+"bn": "ক্ষতি করা যাবে না, ক্ষতির বদলে ক্ষতিও করা যাবে না।"
+}
+]

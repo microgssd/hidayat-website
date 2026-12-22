@@ -1,0 +1,15 @@
+import Link from 'next/link'; import { notFound } from 'next/navigation'; import Head from '@/components/Head'; import StoryDoor from '@/components/StoryDoor'; import { PlayAyah } from '@/components/HomeBits'; import { Title, Glyph } from '@/components/Ui';
+import { langOf } from '@/lib/page'; import { STORIES } from '@/content/stories'; import { MORE } from '@/content/lessons'; import { X } from '@/content/extra'; import { surahs, ayahsOf, trans } from '@/lib/data'; import { arNum, num, pick, isLang } from '@/lib/i18n';
+type P = { params: Promise<{ lang: string; slug: string }> };
+export const dynamicParams = false; export const generateStaticParams = () => STORIES.map((g) => ({ slug: g.slug }));
+export async function generateMetadata({ params }: P) { const { lang, slug } = await params; const g = STORIES.find((x) => x.slug === slug); return g && isLang(lang) ? { title: pick(g.name, lang), description: pick(g.hook, lang) } : {}; }
+export default async function Page({ params }: P) {
+  const { lang, t } = await langOf(params); const { slug } = await params; const i = STORIES.findIndex((x) => x.slug === slug); const s = STORIES[i]; if (!s) notFound(); const m = MORE[slug], ar = lang === 'ar' || lang === 'ur'; const nm = (n: number) => (ar ? surahs()[n - 1].ar : surahs()[n - 1].name); const v = ayahsOf(m.key[0])[m.key[1] - 1];
+  return <><Head title={pick(s.name, lang)} intro={slug === 'kahf' ? undefined : t('peace')} scene={slug} icon="stories" /><div className="wrap story"><h2 className="hook">{pick(s.hook, lang)}</h2><p className="drop-c">{pick(s.paras[0], lang)}</p>
+    <blockquote className="orn paper"><span className="chip"><Glyph n="quran" size={18} />{pick(X.keyAyah, lang)}</span><p className="quran" lang="ar" dir="rtl">{v.ar} <span className="end">{'\u06dd' + arNum(m.key[1])}</span></p>{lang !== 'ar' && <p className="tr">{trans(v, lang)}</p>}<div className="acts"><Link className="chip" href={`/${lang}/quran/${m.key[0]}/${m.key[1]}`}>{nm(m.key[0])} {num(m.key.join(':'), lang)}</Link><PlayAyah s={m.key[0]} a={m.key[1]} title={nm(m.key[0])} /></div></blockquote>
+    {s.paras.slice(1).map((p, j) => <p key={j}>{pick(p, lang)}</p>)}<p>{pick(m.para, lang)}</p>
+    <section className="learn"><Title icon="shahada" tone={1}>{pick(X.lessons, lang)}</Title><ol>{m.learn.map((l, j) => <li key={j} className="orn"><span className="rub">{num(j + 1, lang)}</span>{pick(l, lang)}</li>)}</ol></section>
+    <section className="learn"><Title icon="quran">{t('readIn')}</Title><ul className="reft">{s.refs.map(([a, b, c]) => <li key={`${a}${b}`}><Link className="chip" href={`/${lang}/quran/${a}#a${b}`}>{nm(a)} {num(`${a}:${b}`, lang)}–{num(c, lang)}</Link></li>)}</ul></section>
+    <p className="note">{pick(X.noFigures, lang)}</p></div>
+    <section className="tint"><div className="wrap"><div className="doors">{[1, 2, 3, 4].map((d) => STORIES[(i + d) % STORIES.length]).map((x) => <StoryDoor key={x.slug} slug={x.slug} href={`/${lang}/stories/${x.slug}`} name={pick(x.name, lang)} hook={pick(x.hook, lang)} />)}</div></div></section></>;
+}
