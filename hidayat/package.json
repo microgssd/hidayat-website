@@ -1,0 +1,41 @@
+{
+  "name": "hidayat",
+  "version": "1.2.1",
+  "private": true,
+  "engines": {
+    "node": ">=20.9"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "node --conditions=react-server --import tsx --test tests/unit.test.ts",
+    "test:e2e": "node --import tsx tests/e2e.ts",
+    "make-admin": "node --env-file-if-exists=.env.local --conditions=react-server --import tsx scripts/make-admin.ts",
+    "export-app": "node --conditions=react-server --import tsx scripts/export-app.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/kufam": "^5.3.1",
+    "@fontsource/alegreya-sans": "^5.3.1",
+    "@fontsource/amiri-quran": "^5.3.1",
+    "@fontsource/anek-bangla": "^5.3.1",
+    "@fontsource/noto-naskh-arabic": "^5.3.1",
+    "@fontsource/noto-nastaliq-urdu": "^5.3.1",
+    "adhan": "^4.4.6",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@fontsource-variable/figtree": "^5.3.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "axe-core": "^4.14.1",
+    "playwright-core": "^1.66.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
