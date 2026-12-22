@@ -1,0 +1,3 @@
+import Head from '@/components/Head'; import Gifts from '@/components/Gifts'; import { langOf, meta, type LP } from '@/lib/page'; import Adab from '@/components/Adab'; import { PURPOSE } from '@/content/pages'; import { pick } from '@/lib/i18n';
+export const generateMetadata = meta('support');
+export default async function Page({ params }: LP) { const { t, lang } = await langOf(params); return <><Head title={t('support')} scene="seerah" icon="support" /><div className="wrap story orn paper">{PURPOSE.map((p, i) => <p key={i}>{pick(p, lang)}</p>)}<Gifts /></div><div className="wrap"><Adab lang={lang} /></div></>; }

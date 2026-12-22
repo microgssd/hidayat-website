@@ -1,0 +1,422 @@
+[
+ {
+  "id": "h1",
+  "cat": "morning",
+  "book": "bukhari",
+  "no": 6306,
+  "title": {
+   "en": "Sayyid al-Istighfar: the best way to ask forgiveness",
+   "ur": "سید الاستغفار",
+   "ru": "Sayyidul Istighfar",
+   "bn": "সাইয়িদুল ইস্তিগফার",
+   "ar": "سيد الاستغفار",
+   "fr": "Sayyid al-Istighfar : la meilleure façon de demander pardon"
+  },
+  "ar": "اللَّهُمَّ أَنْتَ رَبِّي، لاَ إِلَهَ إِلاَّ أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَىَّ وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ",
+  "en": "O Allah, You are my Lord; there is no god but You. You created me and I am Your servant, and I keep Your covenant and promise as best I can. I seek refuge in You from the evil I have done. I admit Your blessings upon me and I admit my sin, so forgive me, for none forgives sins but You.",
+  "ur": "اے اللہ! تو میرا رب ہے، تیرے سوا کوئی معبود نہیں، تو نے مجھے پیدا کیا اور میں تیرا بندہ ہوں، اور اپنی طاقت کے مطابق تیرے عہد اور وعدے پر قائم ہوں۔ اپنے کیے کے شر سے تیری پناہ چاہتا ہوں، تیری نعمت کا اور اپنے گناہ کا اقرار کرتا ہوں، پس مجھے بخش دے کہ تیرے سوا کوئی گناہ نہیں بخشتا۔",
+  "ru": "Ae Allah! Tu mera Rab hai, tere siwa koi mabood nahi, tu ne mujhe paida kiya aur main tera banda hoon, aur apni taqat ke mutabiq tere ahad aur waade par qaim hoon. Apne kiye ke shar se teri panah chahta hoon, teri nemat ka aur apne gunah ka iqrar karta hoon, pas mujhe bakhsh de ke tere siwa koi gunah nahi bakhshta.",
+  "bn": "হে আল্লাহ! তুমি আমার রব, তুমি ছাড়া কোনো ইলাহ নেই। তুমি আমাকে সৃষ্টি করেছ, আমি তোমার বান্দা, আর সাধ্যমতো তোমার অঙ্গীকার ও প্রতিশ্রুতির উপর আছি। আমার কৃতকর্মের অনিষ্ট থেকে তোমার আশ্রয় চাই, তোমার নেয়ামত ও আমার গুনাহ স্বীকার করি; তাই আমাকে ক্ষমা করো, তুমি ছাড়া কেউ গুনাহ ক্ষমা করে না।",
+  "fr": "Ô Allah, Tu es mon Seigneur ; il n’y a pas d’autre dieu que Toi. Tu m’as créé et je suis Ton serviteur, et je tiens Ton pacte et Ta promesse autant que je le peux. Je cherche refuge auprès de Toi contre le mal que j’ai fait. Je reconnais Tes bienfaits envers moi et je reconnais mon péché ; pardonne-moi donc, car nul ne pardonne les péchés sauf Toi."
+ },
+ {
+  "id": "h2",
+  "cat": "morning",
+  "book": "tirmidhi",
+  "no": 3388,
+  "title": {
+   "en": "For protection, morning and evening",
+   "ur": "صبح و شام حفاظت کی دعا",
+   "ru": "Subah o shaam hifazat ki dua",
+   "bn": "সকাল-সন্ধ্যায় সুরক্ষার দোয়া",
+   "ar": "للحفظ صباحا ومساء",
+   "fr": "Pour être protégé, matin et soir"
+  },
+  "ar": "بِسْمِ اللَّهِ الَّذِي لاَ يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الأَرْضِ وَلاَ فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+  "en": "In the name of Allah, with whose name nothing on earth or in heaven can cause harm, and He is the All-Hearing, the All-Knowing.",
+  "ur": "اللہ کے نام سے جس کے نام کے ساتھ زمین و آسمان کی کوئی چیز نقصان نہیں پہنچا سکتی، اور وہ سننے والا جاننے والا ہے۔",
+  "ru": "Allah ke naam se jis ke naam ke saath zameen o aasman ki koi cheez nuqsan nahi pohancha sakti, aur woh sunne wala jaanne wala hai.",
+  "bn": "আল্লাহর নামে, যাঁর নামের সাথে আসমান ও যমীনের কোনো কিছুই ক্ষতি করতে পারে না; তিনি সর্বশ্রোতা, সর্বজ্ঞ।",
+  "fr": "Au nom d’Allah, avec le nom de qui rien sur terre ni au ciel ne peut nuire, et Il est Celui qui entend tout, l’Omniscient."
+ },
+ {
+  "id": "h3",
+  "cat": "morning",
+  "book": "ibnmajah",
+  "no": 925,
+  "title": {
+   "en": "After Fajr: knowledge, provision and accepted deeds",
+   "ur": "فجر کے بعد کی دعا",
+   "ru": "Fajr ke baad ki dua",
+   "bn": "ফজরের পরের দোয়া",
+   "ar": "بعد صلاة الفجر",
+   "fr": "Après le Fajr : science, subsistance et œuvres acceptées"
+  },
+  "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلاً مُتَقَبَّلاً",
+  "en": "O Allah, I ask You for beneficial knowledge, good provision and accepted deeds.",
+  "ur": "اے اللہ! میں تجھ سے نفع دینے والا علم، پاکیزہ رزق اور مقبول عمل مانگتا ہوں۔",
+  "ru": "Ae Allah! Main tujh se nafa dene wala ilm, pakeeza rizq aur maqbool amal maangta hoon.",
+  "bn": "হে আল্লাহ! আমি তোমার কাছে উপকারী জ্ঞান, পবিত্র রিযিক ও কবুল আমল চাই।",
+  "fr": "Ô Allah, je Te demande une science utile, une bonne subsistance et des œuvres acceptées."
+ },
+ {
+  "id": "h4",
+  "cat": "sleep",
+  "book": "bukhari",
+  "no": 6324,
+  "title": {
+   "en": "Before sleeping",
+   "ur": "سونے سے پہلے",
+   "ru": "Sone se pehle",
+   "bn": "ঘুমানোর আগে",
+   "ar": "عند النوم",
+   "fr": "Avant de dormir"
+  },
+  "ar": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+  "en": "In Your name, O Allah, I die and I live.",
+  "ur": "اے اللہ! تیرے نام سے مرتا ہوں اور جیتا ہوں۔",
+  "ru": "Ae Allah! Tere naam se marta hoon aur jeeta hoon.",
+  "bn": "হে আল্লাহ! তোমার নামেই আমি মরি ও বাঁচি।",
+  "fr": "En Ton nom, ô Allah, je meurs et je vis."
+ },
+ {
+  "id": "h5",
+  "cat": "sleep",
+  "book": "bukhari",
+  "no": 6312,
+  "title": {
+   "en": "On waking up",
+   "ur": "جاگنے پر",
+   "ru": "Jaagne par",
+   "bn": "ঘুম থেকে উঠে",
+   "ar": "عند الاستيقاظ",
+   "fr": "Au réveil"
+  },
+  "ar": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
+  "en": "Praise be to Allah who gave us life after causing us to die, and to Him is the resurrection.",
+  "ur": "سب تعریف اللہ کے لیے جس نے ہمیں موت کے بعد زندگی دی اور اسی کی طرف اٹھ کر جانا ہے۔",
+  "ru": "Sab tareef Allah ke liye jis ne humein maut ke baad zindagi di aur usi ki taraf uth kar jaana hai.",
+  "bn": "সকল প্রশংসা আল্লাহর, যিনি মৃত্যুর পর আমাদের জীবন দিয়েছেন এবং তাঁর দিকেই পুনরুত্থান।",
+  "fr": "Louange à Allah qui nous a rendu la vie après nous avoir fait mourir, et c’est vers Lui la résurrection."
+ },
+ {
+  "id": "h6",
+  "cat": "home",
+  "book": "tirmidhi",
+  "no": 3426,
+  "title": {
+   "en": "Leaving home",
+   "ur": "گھر سے نکلتے وقت",
+   "ru": "Ghar se nikalte waqt",
+   "bn": "ঘর থেকে বের হওয়ার সময়",
+   "ar": "عند الخروج من المنزل",
+   "fr": "En sortant de chez soi"
+  },
+  "ar": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ لاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ",
+  "en": "In the name of Allah, I rely upon Allah; there is no power and no strength except with Allah.",
+  "ur": "اللہ کے نام سے، میں نے اللہ پر بھروسا کیا، اللہ کے سوا کوئی طاقت و قوت نہیں۔",
+  "ru": "Allah ke naam se, main ne Allah par bharosa kiya, Allah ke siwa koi taqat o quwwat nahi.",
+  "bn": "আল্লাহর নামে, আল্লাহর উপর ভরসা করলাম; আল্লাহ ছাড়া কোনো শক্তি ও সামর্থ্য নেই।",
+  "fr": "Au nom d’Allah, je m’en remets à Allah ; il n’y a de force et de puissance que par Allah."
+ },
+ {
+  "id": "h7",
+  "cat": "home",
+  "book": "bukhari",
+  "no": 142,
+  "title": {
+   "en": "Entering the toilet",
+   "ur": "بیت الخلا جاتے وقت",
+   "ru": "Bait-ul-khala jaate waqt",
+   "bn": "শৌচাগারে প্রবেশের সময়",
+   "ar": "عند دخول الخلاء",
+   "fr": "En entrant aux toilettes"
+  },
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
+  "en": "O Allah, I seek refuge in You from evil and from evil beings.",
+  "ur": "اے اللہ! میں ناپاک جنوں اور ناپاک جنیوں سے تیری پناہ چاہتا ہوں۔",
+  "ru": "Ae Allah! Main napaak jinnon aur napaak jinniyon se teri panah chahta hoon.",
+  "bn": "হে আল্লাহ! আমি অপবিত্র জিন ও জিন্নী থেকে তোমার আশ্রয় চাই।",
+  "fr": "Ô Allah, je cherche refuge auprès de Toi contre le mal et les êtres mauvais."
+ },
+ {
+  "id": "h8",
+  "cat": "home",
+  "book": "tirmidhi",
+  "no": 7,
+  "title": {
+   "en": "Leaving the toilet",
+   "ur": "بیت الخلا سے نکلتے وقت",
+   "ru": "Bait-ul-khala se nikalte waqt",
+   "bn": "শৌচাগার থেকে বের হয়ে",
+   "ar": "عند الخروج من الخلاء",
+   "fr": "En sortant des toilettes"
+  },
+  "ar": "غُفْرَانَكَ",
+  "en": "I seek Your forgiveness.",
+  "ur": "میں تیری بخشش چاہتا ہوں۔",
+  "ru": "Main teri bakhshish chahta hoon.",
+  "bn": "আমি তোমার ক্ষমা চাই।",
+  "fr": "Je demande Ton pardon."
+ },
+ {
+  "id": "h9",
+  "cat": "food",
+  "book": "tirmidhi",
+  "no": 3458,
+  "title": {
+   "en": "After eating",
+   "ur": "کھانے کے بعد",
+   "ru": "Khane ke baad",
+   "bn": "খাওয়ার পরে",
+   "ar": "بعد الطعام",
+   "fr": "Après avoir mangé"
+  },
+  "ar": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ قُوَّةٍ",
+  "en": "Praise be to Allah who fed me this and provided it for me without any strength or power from me.",
+  "ur": "سب تعریف اللہ کے لیے جس نے مجھے یہ کھلایا اور میری طاقت و قوت کے بغیر مجھے عطا کیا۔",
+  "ru": "Sab tareef Allah ke liye jis ne mujhe yeh khilaya aur meri taqat o quwwat ke baghair mujhe ata kiya.",
+  "bn": "সকল প্রশংসা আল্লাহর, যিনি আমার কোনো শক্তি ও সামর্থ্য ছাড়াই আমাকে এটি খাওয়ালেন ও রিযিক দিলেন।",
+  "fr": "Louange à Allah qui m’a nourri de ceci et me l’a accordé sans force ni puissance de ma part."
+ },
+ {
+  "id": "h10",
+  "cat": "food",
+  "book": "abudawud",
+  "no": 2357,
+  "title": {
+   "en": "Breaking the fast",
+   "ur": "افطار کی دعا",
+   "ru": "Iftar ki dua",
+   "bn": "ইফতারের দোয়া",
+   "ar": "عند الإفطار",
+   "fr": "À la rupture du jeûne"
+  },
+  "ar": "ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الأَجْرُ إِنْ شَاءَ اللَّهُ",
+  "en": "Thirst has gone, the veins are moist, and the reward is assured, if Allah wills.",
+  "ur": "پیاس بجھ گئی، رگیں تر ہو گئیں اور اجر ثابت ہو گیا، ان شاء اللہ۔",
+  "ru": "Pyaas bujh gayi, ragein tar ho gayin aur ajar sabit ho gaya, In sha Allah.",
+  "bn": "তৃষ্ণা মিটেছে, শিরা সিক্ত হয়েছে এবং ইনশাআল্লাহ সওয়াব নিশ্চিত হয়েছে।",
+  "fr": "La soif est partie, les veines sont abreuvées et la récompense est assurée, si Allah le veut."
+ },
+ {
+  "id": "h11",
+  "cat": "mosque",
+  "book": "muslim",
+  "no": 713,
+  "title": {
+   "en": "Entering the mosque",
+   "ur": "مسجد میں داخل ہوتے وقت",
+   "ru": "Masjid mein dakhil hote waqt",
+   "bn": "মসজিদে প্রবেশের সময়",
+   "ar": "عند دخول المسجد",
+   "fr": "En entrant à la mosquée"
+  },
+  "ar": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+  "en": "O Allah, open for me the gates of Your mercy.",
+  "ur": "اے اللہ! میرے لیے اپنی رحمت کے دروازے کھول دے۔",
+  "ru": "Ae Allah! Mere liye apni rehmat ke darwaze khol de.",
+  "bn": "হে আল্লাহ! আমার জন্য তোমার রহমতের দরজাগুলো খুলে দাও।",
+  "fr": "Ô Allah, ouvre-moi les portes de Ta miséricorde."
+ },
+ {
+  "id": "h12",
+  "cat": "mosque",
+  "book": "muslim",
+  "no": 713,
+  "title": {
+   "en": "Leaving the mosque",
+   "ur": "مسجد سے نکلتے وقت",
+   "ru": "Masjid se nikalte waqt",
+   "bn": "মসজিদ থেকে বের হওয়ার সময়",
+   "ar": "عند الخروج من المسجد",
+   "fr": "En sortant de la mosquée"
+  },
+  "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ",
+  "en": "O Allah, I ask You for Your bounty.",
+  "ur": "اے اللہ! میں تجھ سے تیرا فضل مانگتا ہوں۔",
+  "ru": "Ae Allah! Main tujh se tera fazal maangta hoon.",
+  "bn": "হে আল্লাহ! আমি তোমার অনুগ্রহ চাই।",
+  "fr": "Ô Allah, je Te demande de Ta faveur."
+ },
+ {
+  "id": "h13",
+  "cat": "mosque",
+  "book": "bukhari",
+  "no": 614,
+  "title": {
+   "en": "After the adhan",
+   "ur": "اذان کے بعد",
+   "ru": "Azaan ke baad",
+   "bn": "আযানের পরে",
+   "ar": "بعد الأذان",
+   "fr": "Après l’adhan"
+  },
+  "ar": "اللَّهُمَّ رَبَّ هَذِهِ الدَّعْوَةِ التَّامَّةِ وَالصَّلاَةِ الْقَائِمَةِ آتِ مُحَمَّدًا الْوَسِيلَةَ وَالْفَضِيلَةَ وَابْعَثْهُ مَقَامًا مَحْمُودًا الَّذِي وَعَدْتَهُ",
+  "en": "O Allah, Lord of this perfect call and established prayer, grant Muhammad al-Wasilah and virtue, and raise him to the praised station You promised him.",
+  "ur": "اے اللہ! اس کامل پکار اور قائم ہونے والی نماز کے رب! محمد ﷺ کو وسیلہ اور فضیلت عطا فرما اور انہیں اس مقام محمود پر پہنچا جس کا تو نے وعدہ کیا ہے۔",
+  "ru": "Ae Allah! Is kaamil pukaar aur qaim hone wali namaz ke Rab! Muhammad ﷺ ko waseela aur fazeelat ata farma aur unhein us maqam-e-mahmood par pohancha jis ka tu ne waada kiya hai.",
+  "bn": "হে আল্লাহ! এই পরিপূর্ণ আহ্বান ও প্রতিষ্ঠিত সালাতের রব! মুহাম্মাদ ﷺ-কে ওয়াসীলা ও মর্যাদা দান করো এবং তাঁকে সেই প্রশংসিত স্থানে পৌঁছাও যার প্রতিশ্রুতি তুমি দিয়েছ।",
+  "fr": "Ô Allah, Seigneur de cet appel parfait et de la prière que l’on accomplit, accorde à Mouhammad al-Wasila et le mérite, et élève-le au rang loué que Tu lui as promis."
+ },
+ {
+  "id": "h14",
+  "cat": "travel",
+  "book": "muslim",
+  "no": 1342,
+  "title": {
+   "en": "Setting out on a journey",
+   "ur": "سفر کی دعا",
+   "ru": "Safar ki dua",
+   "bn": "সফরের দোয়া",
+   "ar": "دعاء السفر",
+   "fr": "En partant en voyage"
+  },
+  "ar": "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ",
+  "en": "Glory be to Him who placed this at our service, for we could not have done it ourselves, and to our Lord we shall return.",
+  "ur": "پاک ہے وہ جس نے اسے ہمارے بس میں کر دیا، ورنہ ہم اسے قابو میں نہ لا سکتے تھے، اور ہم اپنے رب کی طرف لوٹنے والے ہیں۔",
+  "ru": "Paak hai woh jis ne ise hamare bas mein kar diya, warna hum ise qaboo mein na la sakte the, aur hum apne Rab ki taraf lautne wale hain.",
+  "bn": "পবিত্র তিনি, যিনি এটিকে আমাদের অধীন করেছেন, আমরা নিজেরা একে বশ করতে পারতাম না; আর আমরা আমাদের রবের কাছেই ফিরে যাব।",
+  "fr": "Gloire à Celui qui a mis ceci à notre service, car nous n’en étions pas capables, et c’est vers notre Seigneur que nous retournerons."
+ },
+ {
+  "id": "h15",
+  "cat": "heart",
+  "book": "bukhari",
+  "no": 6369,
+  "title": {
+   "en": "For worry, grief and debt",
+   "ur": "فکر، غم اور قرض کے لیے",
+   "ru": "Fikar, gham aur qarz ke liye",
+   "bn": "দুশ্চিন্তা, দুঃখ ও ঋণের জন্য",
+   "ar": "للهم والحزن والدين",
+   "fr": "Pour le souci, le chagrin et les dettes"
+  },
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْبُخْلِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ",
+  "en": "O Allah, I seek refuge in You from worry and grief, from weakness and laziness, from cowardice and miserliness, from the burden of debt and from being overpowered by people.",
+  "ur": "اے اللہ! میں فکر اور غم سے، عاجزی اور سستی سے، بزدلی اور بخل سے، قرض کے بوجھ اور لوگوں کے غلبے سے تیری پناہ چاہتا ہوں۔",
+  "ru": "Ae Allah! Main fikar aur gham se, aajizi aur susti se, buzdili aur bukhl se, qarz ke bojh aur logon ke ghalbe se teri panah chahta hoon.",
+  "bn": "হে আল্লাহ! আমি দুশ্চিন্তা ও দুঃখ, অক্ষমতা ও অলসতা, ভীরুতা ও কৃপণতা, ঋণের বোঝা এবং মানুষের প্রাধান্য থেকে তোমার আশ্রয় চাই।",
+  "fr": "Ô Allah, je cherche refuge auprès de Toi contre le souci et le chagrin, la faiblesse et la paresse, la lâcheté et l’avarice, le poids de la dette et la domination des hommes."
+ },
+ {
+  "id": "h16",
+  "cat": "heart",
+  "book": "tirmidhi",
+  "no": 2140,
+  "title": {
+   "en": "For a steady heart",
+   "ur": "دل کی ثابت قدمی کے لیے",
+   "ru": "Dil ki sabit-qadmi ke liye",
+   "bn": "অন্তরের দৃঢ়তার জন্য",
+   "ar": "لثبات القلب",
+   "fr": "Pour un cœur ferme"
+  },
+  "ar": "يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ",
+  "en": "O Turner of hearts, keep my heart firm upon Your religion.",
+  "ur": "اے دلوں کو پھیرنے والے! میرے دل کو اپنے دین پر ثابت رکھ۔",
+  "ru": "Ae dilon ko pherne wale! Mere dil ko apne deen par sabit rakh.",
+  "bn": "হে অন্তর পরিবর্তনকারী! আমার অন্তরকে তোমার দ্বীনের উপর অবিচল রাখো।",
+  "fr": "Ô Toi qui retournes les cœurs, affermis mon cœur dans Ta religion."
+ },
+ {
+  "id": "h17",
+  "cat": "heart",
+  "book": "bukhari",
+  "no": 1166,
+  "title": {
+   "en": "Istikhara: when making a decision",
+   "ur": "استخارہ کی دعا",
+   "ru": "Istikhara ki dua",
+   "bn": "ইস্তিখারার দোয়া",
+   "ar": "دعاء الاستخارة",
+   "fr": "Istikhara : au moment de décider"
+  },
+  "ar": "اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ، وَأَسْأَلُكَ مِنْ فَضْلِكَ الْعَظِيمِ، فَإِنَّكَ تَقْدِرُ وَلاَ أَقْدِرُ وَتَعْلَمُ وَلاَ أَعْلَمُ وَأَنْتَ عَلاَّمُ الْغُيُوبِ، اللَّهُمَّ إِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الأَمْرَ خَيْرٌ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي ـ أَوْ قَالَ عَاجِلِ أَمْرِي وَآجِلِهِ ـ فَاقْدُرْهُ لِي وَيَسِّرْهُ لِي ثُمَّ بَارِكْ لِي فِيهِ، وَإِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الأَمْرَ شَرٌّ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي ـ أَوْ قَالَ فِي عَاجِلِ أَمْرِي وَآجِلِهِ ـ فَاصْرِفْهُ عَنِّي وَاصْرِفْنِي عَنْهُ، وَاقْدُرْ لِي الْخَيْرَ حَيْثُ كَانَ ثُمَّ أَرْضِنِي بِهِ",
+  "en": "O Allah, I seek Your guidance through Your knowledge and strength through Your power, and I ask of Your great bounty; You are able and I am not, You know and I do not. If this matter is good for my religion, my life and my end, decree it for me, make it easy and bless it. If it is bad for me, turn it away from me and turn me from it, decree what is good for me wherever it may be, and make me content with it.",
+  "ur": "اے اللہ! میں تیرے علم کے ذریعے خیر اور تیری قدرت کے ذریعے طاقت مانگتا ہوں، اور تیرے بڑے فضل کا سوال کرتا ہوں؛ تو قادر ہے میں نہیں، تو جانتا ہے میں نہیں۔ اگر یہ کام میرے دین، زندگی اور انجام کے لیے بہتر ہے تو اسے میرے لیے مقدر، آسان اور بابرکت کر۔ اور اگر برا ہے تو اسے مجھ سے اور مجھے اس سے پھیر دے، جہاں بھی خیر ہو وہ میرے لیے مقدر کر اور مجھے اس پر راضی کر دے۔",
+  "ru": "Ae Allah! Main tere ilm ke zariye khair aur teri qudrat ke zariye taqat maangta hoon, aur tere baray fazal ka sawal karta hoon; tu qadir hai main nahi, tu jaanta hai main nahi. Agar yeh kaam mere deen, zindagi aur anjaam ke liye behtar hai to ise mere liye muqaddar, aasan aur babarkat kar. Aur agar bura hai to ise mujh se aur mujhe is se pher de, jahan bhi khair ho woh mere liye muqaddar kar aur mujhe us par raazi kar de.",
+  "bn": "হে আল্লাহ! আমি তোমার জ্ঞানের মাধ্যমে কল্যাণ ও তোমার ক্ষমতার মাধ্যমে সামর্থ্য চাই, এবং তোমার মহা অনুগ্রহ প্রার্থনা করি; তুমি সক্ষম আমি নই, তুমি জানো আমি জানি না। এই কাজ যদি আমার দ্বীন, জীবন ও পরিণামের জন্য কল্যাণকর হয়, তবে তা আমার জন্য নির্ধারণ করো, সহজ করো ও বরকত দাও। আর যদি তা অকল্যাণকর হয়, তবে তা আমার থেকে ও আমাকে তা থেকে সরিয়ে দাও, যেখানেই কল্যাণ থাকুক তা আমার জন্য নির্ধারণ করো এবং আমাকে তাতে সন্তুষ্ট করো।",
+  "fr": "Ô Allah, je demande Ta guidance par Ta science et la force par Ta puissance, et je Te demande de Ton immense faveur ; Tu peux et je ne peux pas, Tu sais et je ne sais pas. Si cette affaire est un bien pour ma religion, ma vie et ma fin, décrète-la pour moi, facilite-la et bénis-la. Si elle est un mal pour moi, écarte-la de moi et écarte-moi d’elle, décrète pour moi le bien où qu’il soit, et rends-moi satisfait de lui."
+ },
+ {
+  "id": "h18",
+  "cat": "healing",
+  "book": "bukhari",
+  "no": 5743,
+  "title": {
+   "en": "For someone who is ill",
+   "ur": "بیمار کے لیے",
+   "ru": "Beemar ke liye",
+   "bn": "অসুস্থ ব্যক্তির জন্য",
+   "ar": "للمريض",
+   "fr": "Pour une personne malade"
+  },
+  "ar": "اللَّهُمَّ رَبَّ النَّاسِ أَذْهِبِ الْبَاسَ، اشْفِهِ وَأَنْتَ الشَّافِي، لاَ شِفَاءَ إِلاَّ شِفَاؤُكَ، شِفَاءً لاَ يُغَادِرُ سَقَمًا",
+  "en": "O Allah, Lord of mankind, remove the harm and heal, for You are the Healer. There is no healing but Your healing, a healing that leaves no illness behind.",
+  "ur": "اے اللہ، لوگوں کے رب! تکلیف دور کر اور شفا دے، تو ہی شفا دینے والا ہے، تیری شفا کے سوا کوئی شفا نہیں، ایسی شفا جو کوئی بیماری نہ چھوڑے۔",
+  "ru": "Ae Allah, logon ke Rab! Takleef door kar aur shifa de, tu hi shifa dene wala hai, teri shifa ke siwa koi shifa nahi, aisi shifa jo koi beemari na chhore.",
+  "bn": "হে আল্লাহ, মানুষের রব! কষ্ট দূর করো ও আরোগ্য দাও, তুমিই আরোগ্যদাতা; তোমার আরোগ্য ছাড়া কোনো আরোগ্য নেই, এমন আরোগ্য যা কোনো রোগ বাকি রাখে না।",
+  "fr": "Ô Allah, Seigneur des hommes, écarte le mal et guéris, car Tu es Celui qui guérit. Il n’y a de guérison que la Tienne, une guérison qui ne laisse aucune maladie."
+ },
+ {
+  "id": "h19",
+  "cat": "salah",
+  "book": "abudawud",
+  "no": 1522,
+  "title": {
+   "en": "After every prayer",
+   "ur": "ہر نماز کے بعد",
+   "ru": "Har namaz ke baad",
+   "bn": "প্রত্যেক সালাতের পরে",
+   "ar": "دبر كل صلاة",
+   "fr": "Après chaque prière"
+  },
+  "ar": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
+  "en": "O Allah, help me to remember You, to thank You and to worship You well.",
+  "ur": "اے اللہ! اپنے ذکر، اپنے شکر اور اپنی اچھی عبادت پر میری مدد فرما۔",
+  "ru": "Ae Allah! Apne zikr, apne shukar aur apni achhi ibadat par meri madad farma.",
+  "bn": "হে আল্লাহ! তোমার যিকির, তোমার শোকর ও সুন্দরভাবে তোমার ইবাদত করতে আমাকে সাহায্য করো।",
+  "fr": "Ô Allah, aide-moi à me souvenir de Toi, à Te remercier et à bien T’adorer."
+ },
+ {
+  "id": "h20",
+  "cat": "salah",
+  "book": "bukhari",
+  "no": 834,
+  "title": {
+   "en": "Before the salam in prayer",
+   "ur": "نماز میں سلام سے پہلے",
+   "ru": "Namaz mein salam se pehle",
+   "bn": "সালাতে সালামের আগে",
+   "ar": "قبل السلام في الصلاة",
+   "fr": "Avant le salam dans la prière"
+  },
+  "ar": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا وَلاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ، وَارْحَمْنِي إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ",
+  "en": "O Allah, I have wronged myself greatly, and none forgives sins but You. Grant me forgiveness from Yourself and have mercy on me; You are the Forgiving, the Merciful.",
+  "ur": "اے اللہ! میں نے اپنی جان پر بہت ظلم کیا اور تیرے سوا کوئی گناہ نہیں بخشتا، پس اپنی طرف سے مجھے بخش دے اور مجھ پر رحم فرما، بے شک تو بخشنے والا مہربان ہے۔",
+  "ru": "Ae Allah! Main ne apni jaan par bohat zulm kiya aur tere siwa koi gunah nahi bakhshta, pas apni taraf se mujhe bakhsh de aur mujh par reham farma, beshak tu bakhshne wala meharban hai.",
+  "bn": "হে আল্লাহ! আমি নিজের উপর অনেক জুলুম করেছি, আর তুমি ছাড়া কেউ গুনাহ ক্ষমা করে না। তাই তোমার পক্ষ থেকে আমাকে ক্ষমা করো ও দয়া করো; নিশ্চয় তুমি ক্ষমাশীল, দয়ালু।",
+  "fr": "Ô Allah, je me suis fait beaucoup de tort, et nul ne pardonne les péchés sauf Toi. Accorde-moi un pardon de Ta part et fais-moi miséricorde ; Tu es le Pardonneur, le Miséricordieux."
+ },
+ {
+  "id": "h21",
+  "cat": "ramadan",
+  "book": "ibnmajah",
+  "no": 3850,
+  "title": {
+   "en": "For Laylat al-Qadr",
+   "ur": "شب قدر کی دعا",
+   "ru": "Shab-e-Qadr ki dua",
+   "bn": "লাইলাতুল কদরের দোয়া",
+   "ar": "ليلة القدر",
+   "fr": "Pour Laylat al-Qadr"
+  },
+  "ar": "اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+  "en": "O Allah, You are Pardoning and You love to pardon, so pardon me.",
+  "ur": "اے اللہ! تو معاف کرنے والا ہے، معافی کو پسند کرتا ہے، پس مجھے معاف فرما۔",
+  "ru": "Ae Allah! Tu maaf karne wala hai, maafi ko pasand karta hai, pas mujhe maaf farma.",
+  "bn": "হে আল্লাহ! তুমি ক্ষমাশীল, ক্ষমা করতে ভালোবাসো, তাই আমাকে ক্ষমা করো।",
+  "fr": "Ô Allah, Tu es Celui qui pardonne et Tu aimes pardonner, alors pardonne-moi."
+ }
+]

@@ -1,0 +1,5 @@
+import { DESC } from '@/content/extra';
+import Link from 'next/link'; import { Medal } from '@/components/Ui'; import Head from '@/components/Head'; import { langOf, meta, type LP } from '@/lib/page'; import { SEERAH } from '@/content/stories'; import { num, pick } from '@/lib/i18n';
+const IC = ['mosque', 'family', 'quran', 'travel', 'forgive', 'sleep', 'journey', 'shahada', 'duas', 'kaaba', 'hajj'];
+export const generateMetadata = meta('seerah');
+export default async function Page({ params }: LP) { const { lang, t } = await langOf(params); return <><Head title={t('seerah')} intro={pick(DESC.seerah, lang)} scene="seerah" icon="seerah" /><ol className="tl wrap">{SEERAH.map((e, i) => <li key={e.year}><span className="yr"><Medal n={IC[i]} size={64} tone={i} />{num(e.year, lang)}</span><div className="orn"><h2>{pick(e.title, lang)}</h2><p>{pick(e.text, lang)}</p>{e.ref && <Link className="chip" href={`/${lang}/quran/${e.ref[0]}/${e.ref[1]}`}>{t('quran')} {num(`${e.ref[0]}:${e.ref[1]}`, lang)}</Link>}</div></li>)}</ol></>; }
