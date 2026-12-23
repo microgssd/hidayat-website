@@ -1,0 +1,2 @@
+import { ADAB, ADAB_INTRO, ADAB_TITLE } from '@/content/adab'; import { Medal, Title } from './Ui'; import { pick, type Lang } from '@/lib/i18n';
+export default function Adab({ lang }: { lang: Lang }) { return <section id="adab"><Title icon="mosque" sub={pick(ADAB_INTRO, lang)}>{pick(ADAB_TITLE, lang)}</Title><ul className="cards2">{ADAB.map((a, i) => <li key={a.icon} className="orn"><Medal n={a.icon} size={58} tone={i} /><div><h3>{pick(a.title, lang)}</h3><p>{pick(a.text, lang)}</p></div></li>)}</ul></section>; }
